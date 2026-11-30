@@ -1,0 +1,20 @@
+{
+  "name": "Еда в тренде — рецепты из того, что есть дома",
+  "short_name": "Еда в тренде",
+  "description": "Подбор блюд по продуктам, КБЖУ и список покупок по отделам.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FBF7F0",
+  "theme_color": "#059E76",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
